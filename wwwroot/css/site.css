@@ -1,0 +1,12 @@
+html {
+  font-size: 14px;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.table caption {
+  font-weight: bold;
+  color: #212529;
+}
